@@ -1,0 +1,9 @@
+# Sharp Hamming Separation for Private and Robust Gaussian Mean Testing
+
+We study how many sample replacements separate a Gaussian null from a random direction mixture. A statistic with bounded sensitivity witnesses this separation. We derive testing rates under privacy, adaptive contamination and small error and give a polynomial-time relaxation when the sample size does not exceed the dimension.
+
+[Read the paper](main.pdf) · [Abstract](https://andotheror.github.io/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html)
+
+Topics: Gaussian mean testing, differential privacy, robust statistics.
+
+AI assisted with developing mathematical results, proofs, and manuscript preparation.
