@@ -2,7 +2,7 @@
 
 How many data points must change to distinguish Gaussian means under differential privacy or adversarial contamination? We study how many sample replacements separate a Gaussian null from a random direction mixture. A statistic with bounded sensitivity witnesses this separation. We derive testing rates under privacy, adaptive contamination and small error and give a polynomial-time relaxation when the sample size does not exceed the dimension.
 
-[Read the paper](main.pdf) · [Abstract](https://andotheror.github.io/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html)
+[Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622433) · [Abstract](https://andotheror.github.io/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html)
 
 Topics: Gaussian mean testing, differential privacy, robust statistics.
 
