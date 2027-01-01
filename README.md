@@ -1,10 +1,10 @@
 # Sharp Hamming Separation for Private and Robust Gaussian Mean Testing
 
-How many data points must change to distinguish Gaussian means under differential privacy or adversarial contamination?
+How far apart are standard Gaussian samples and samples with an unknown mean shift in Hamming distance? Above the ordinary testing threshold, we show that the minimum expected number of replacements to couple a null sample of size $n$ to a uniform direction mixture at radius $\alpha\le1$ in dimension $d$ is of order $\min\{n\alpha,n^{3/2}\alpha^2/\sqrt d\}.$ A single unit-sensitivity statistic attains this expectation gap against every shift of norm at least $\alpha$. In high dimension we use a stationary potential whose first-order changes cancel under deletion. With more observations we rotate the maximizing direction of a bounded projection statistic. The result gives sample complexity up to constants for Gaussian mean testing with simultaneous approximate differential privacy, adaptive contamination and small testing error. In particular the pure privacy and strong contamination upper bounds have no logarithmic losses in dimension. For $n\le d$ we also give a polynomial-time semidefinite relaxation of the sensitivity witness. For example, at fixed separation and error probability, pure privacy with $\epsilon=d^{-3/4}$ requires just $\Theta(d^{5/6})$ samples even in polynomial time.
 
-We study how many sample replacements separate a Gaussian null from a random direction mixture. A statistic with bounded sensitivity witnesses this separation. We derive testing rates under privacy, adaptive contamination and small error and give a polynomial-time relaxation when the sample size does not exceed the dimension. Above the ordinary detection threshold, the minimum expected Hamming distance between coupled samples has two regimes determined by sample size, dimension and signal strength. The same unit-sensitivity statistic separates the null in expectation from every sufficiently large mean shift, yielding sharp sample complexity bounds for private and robust hypothesis testing.
+Research question: How many data points must change to distinguish Gaussian means under differential privacy or adversarial contamination?
 
-[Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622433) · [Abstract](https://andotheror.github.io/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html)
+[Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622433) · [Abstract](https://mltheory.dev/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html)
 
 Topics: Gaussian mean testing, differential privacy, robust statistics.
 
