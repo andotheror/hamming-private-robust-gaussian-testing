@@ -4,7 +4,7 @@ How far apart are standard Gaussian samples and samples with an unknown mean shi
 
 Research question: How many data points must change to distinguish Gaussian means under differential privacy or adversarial contamination?
 
-[Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622433) · [Abstract](https://mltheory.dev/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html)
+[Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622433) · [Abstract](https://mltheory.dev/p/sharp-hamming-separation-for-private-and-robust-gaussian-mean-testing.html) · [alphaXiv](https://www.alphaxiv.org/abs/2701.hamming-separation-gaussian-mean-testing)
 
 Topics: Gaussian mean testing, differential privacy, robust statistics.
 
